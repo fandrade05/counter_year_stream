@@ -1,0 +1,7 @@
+contador-partner-panel/
+├── .github/
+│   └── workflows/
+│       └── actualizar-panel.yml
+├── generar_panel.py
+├── requirements.txt
+└── README.md
